@@ -7,6 +7,7 @@ My LeetCode problem-solving journey
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/mehak4563/LeetCode/tree/main/0001-two-sum/) | Easy |
+| [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mehak4563/LeetCode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -48,4 +49,12 @@ My LeetCode problem-solving journey
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/mehak4563/LeetCode/tree/main/0001-two-sum/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 <!---LeetCode Topics End-->
