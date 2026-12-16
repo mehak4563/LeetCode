@@ -6,6 +6,7 @@ My LeetCode problem-solving journey
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/mehak4563/LeetCode/tree/main/0001-two-sum/) | Easy |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mehak4563/LeetCode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -43,4 +44,8 @@ My LeetCode problem-solving journey
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/mehak4563/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/mehak4563/LeetCode/tree/main/0001-two-sum/) | Easy |
 <!---LeetCode Topics End-->
