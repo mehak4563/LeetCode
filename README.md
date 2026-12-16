@@ -49,12 +49,19 @@ My LeetCode problem-solving journey
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/mehak4563/LeetCode/tree/main/0001-two-sum/) | Easy |
+| [0567-permutation-in-string](https://github.com/mehak4563/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0567-permutation-in-string](https://github.com/mehak4563/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
 | [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0567-permutation-in-string](https://github.com/mehak4563/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
 | [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0567-permutation-in-string](https://github.com/mehak4563/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
 <!---LeetCode Topics End-->
