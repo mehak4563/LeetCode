@@ -1,5 +1,75 @@
-# LeetCode
-My LeetCode problem-solving journey
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=LeetCode%20Journey&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=One%20problem%20at%20a%20time.%20One%20pattern%20at%20a%20time.&descAlignY=60&descSize=18" alt="LeetCode Journey banner" width="100%"/>
+
+<a href="https://github.com/mehak4563/LeetCode">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFA116&center=true&vCenter=true&width=600&lines=Solving+problems.+Building+intuition.;Arrays+%7C+DP+%7C+Math+%7C+Binary+Search;Consistency+beats+intensity." alt="Typing animation" />
+</a>
+
+<br/>
+
+![Language](https://img.shields.io/badge/Language-Solutions%20in%20Multiple%20Languages-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-LeetCode-1f1f1f?style=for-the-badge&logo=leetcode&logoColor=FFA116)
+![Status](https://img.shields.io/badge/Status-Always%20Learning-success?style=for-the-badge)
+![Repo Size](https://img.shields.io/github/repo-size/mehak4563/LeetCode?style=for-the-badge&color=blueviolet)
+![Last Commit](https://img.shields.io/github/last-commit/mehak4563/LeetCode?style=for-the-badge&color=ff69b4)
+
+</div>
+
+---
+
+## 👋 About This Repo
+
+Welcome to my **LeetCode problem-solving journey**! 🚀
+
+This repository is my personal log of solved problems, covering data structures, algorithms, and the patterns behind them. Every solution is synced automatically, and every problem teaches me something new.
+
+> *"The best way to learn is to solve, struggle, and solve again."*
+
+---
+
+## 📊 My Stats
+
+<div align="center">
+
+<!-- Replace YOUR_LEETCODE_USERNAME with your actual LeetCode username -->
+<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" width="600"/>
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mehak4563&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="500"/>
+
+</div>
+
+---
+
+## 🧭 Quick Navigation
+
+| 🧩 Section | 📌 What's Inside |
+| :--- | :--- |
+| [🛠️ Topics Covered](#-topics-covered) | Problems grouped by data structure and algorithm |
+| [🎯 Approach](#-my-approach) | How I tackle each problem |
+| [🗂️ Repo Structure](#%EF%B8%8F-repo-structure) | How the folders are organised |
+| [📬 Connect](#-lets-connect) | Say hi! |
+
+---
+
+## 🛠️ Topics Covered
+
+<div align="center">
+
+![Array](https://img.shields.io/badge/Array-FFA116?style=flat-square)
+![Dynamic Programming](https://img.shields.io/badge/Dynamic%20Programming-8A2BE2?style=flat-square)
+![Math](https://img.shields.io/badge/Math-0A84FF?style=flat-square)
+![Binary Search](https://img.shields.io/badge/Binary%20Search-2ECC71?style=flat-square)
+![Hash Table](https://img.shields.io/badge/Hash%20Table-E74C3C?style=flat-square)
+![Two Pointers](https://img.shields.io/badge/Two%20Pointers-F39C12?style=flat-square)
+![String](https://img.shields.io/badge/String-16A085?style=flat-square)
+![Sliding Window](https://img.shields.io/badge/Sliding%20Window-D35400?style=flat-square)
+![Number Theory](https://img.shields.io/badge/Number%20Theory-7F8C8D?style=flat-square)
+![Combinatorics](https://img.shields.io/badge/Combinatorics-C0392B?style=flat-square)
+
+</div>
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
@@ -65,3 +135,66 @@ My LeetCode problem-solving journey
 | ------- | ------- |
 | [0567-permutation-in-string](https://github.com/mehak4563/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
 <!---LeetCode Topics End-->
+
+---
+
+## 🎯 My Approach
+
+```text
+1. 📖 Read      →  Understand the problem and constraints
+2. 💡 Brute     →  Start with the simplest working idea
+3. ⚡ Optimize  →  Spot the pattern, cut the complexity
+4. 🧪 Test      →  Edge cases, edge cases, edge cases
+5. 📝 Reflect   →  Note what I learned for next time
+```
+
+| Difficulty | Mindset |
+| :---: | :--- |
+| 🟢 **Easy** | Build speed and clean fundamentals |
+| 🟡 **Medium** | Recognise patterns and apply them confidently |
+| 🔴 **Hard** | Break it down, then break it down again |
+
+---
+
+## 🗂️ Repo Structure
+
+```text
+LeetCode/
+├── 0001-two-sum/
+│   ├── README.md        # Problem statement
+│   └── solution file    # My solution
+├── 0567-permutation-in-string/
+├── 1201-ugly-number-iii/
+├── 1813-sentence-similarity-iii/
+└── ...
+```
+
+Each folder is named `<problem-number>-<problem-slug>` and contains the problem description plus my accepted solution.
+
+---
+
+## 🌱 Goals
+
+- [x] Start the journey and push the first solutions
+- [x] Cover core patterns: Hash Table, Two Pointers, Sliding Window
+- [ ] Master Dynamic Programming
+- [ ] Solve 100 problems
+- [ ] Take part in weekly contests
+- [ ] Tackle my first Hard problems
+
+---
+
+## 📬 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-mehak4563-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mehak4563)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/YOUR_LEETCODE_USERNAME)
+
+<br/>
+
+⭐ **If this repo helped you, consider giving it a star!** ⭐
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=120&section=footer" alt="footer" width="100%"/>
+
+</div>
