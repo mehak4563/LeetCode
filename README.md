@@ -95,6 +95,7 @@ This repository is my personal log of solved problems, covering data structures,
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/mehak4563/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [0263-ugly-number](https://github.com/mehak4563/LeetCode/tree/main/0263-ugly-number/) | Easy |
+| [1015-smallest-integer-divisible-by-k](https://github.com/mehak4563/LeetCode/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 | [1201-ugly-number-iii](https://github.com/mehak4563/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
 | [2485-find-the-pivot-integer](https://github.com/mehak4563/LeetCode/tree/main/2485-find-the-pivot-integer/) | Easy |
 ## Binary Search
@@ -132,6 +133,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0001-two-sum](https://github.com/mehak4563/LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mehak4563/LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0567-permutation-in-string](https://github.com/mehak4563/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
+| [1015-smallest-integer-divisible-by-k](https://github.com/mehak4563/LeetCode/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -177,6 +179,10 @@ This repository is my personal log of solved problems, covering data structures,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/mehak4563/LeetCode/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
+## Pigeonhole Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/mehak4563/LeetCode/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 <!---LeetCode Topics End-->
 
 ---
