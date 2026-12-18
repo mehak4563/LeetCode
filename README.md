@@ -93,6 +93,7 @@ This repository is my personal log of solved problems, covering data structures,
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0007-reverse-integer](https://github.com/mehak4563/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/mehak4563/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [0263-ugly-number](https://github.com/mehak4563/LeetCode/tree/main/0263-ugly-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/mehak4563/LeetCode/tree/main/0728-self-dividing-numbers/) | Easy |
