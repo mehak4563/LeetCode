@@ -148,6 +148,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0003-longest-substring-without-repeating-characters](https://github.com/mehak4563/LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0005-longest-palindromic-substring](https://github.com/mehak4563/LeetCode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0006-zigzag-conversion](https://github.com/mehak4563/LeetCode/tree/main/0006-zigzag-conversion/) | Medium |
+| [0008-string-to-integer-atoi](https://github.com/mehak4563/LeetCode/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0567-permutation-in-string](https://github.com/mehak4563/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
 | [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 ## Sliding Window
