@@ -93,6 +93,7 @@ This repository is my personal log of solved problems, covering data structures,
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/mehak4563/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [1201-ugly-number-iii](https://github.com/mehak4563/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
 | [2485-find-the-pivot-integer](https://github.com/mehak4563/LeetCode/tree/main/2485-find-the-pivot-integer/) | Easy |
 ## Binary Search
