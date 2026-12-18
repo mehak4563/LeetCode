@@ -80,12 +80,14 @@ This repository is my personal log of solved problems, covering data structures,
 | [0004-median-of-two-sorted-arrays](https://github.com/mehak4563/LeetCode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [2256-minimum-average-difference](https://github.com/mehak4563/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mehak4563/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mehak4563/LeetCode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mehak4563/LeetCode/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mehak4563/LeetCode/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mehak4563/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mehak4563/LeetCode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -149,6 +151,7 @@ This repository is my personal log of solved problems, covering data structures,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2256-minimum-average-difference](https://github.com/mehak4563/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mehak4563/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -161,6 +164,10 @@ This repository is my personal log of solved problems, covering data structures,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mehak4563/LeetCode/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mehak4563/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
 
 ---
