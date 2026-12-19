@@ -78,6 +78,7 @@ This repository is my personal log of solved problems, covering data structures,
 | ------- | ------- |
 | [0001-two-sum](https://github.com/mehak4563/LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/mehak4563/LeetCode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0011-container-with-most-water](https://github.com/mehak4563/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/mehak4563/LeetCode/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [2256-minimum-average-difference](https://github.com/mehak4563/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
@@ -141,6 +142,7 @@ This repository is my personal log of solved problems, covering data structures,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mehak4563/LeetCode/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0011-container-with-most-water](https://github.com/mehak4563/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [0567-permutation-in-string](https://github.com/mehak4563/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
 | [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 ## String
@@ -192,6 +194,10 @@ This repository is my personal log of solved problems, covering data structures,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0010-regular-expression-matching](https://github.com/mehak4563/LeetCode/tree/main/0010-regular-expression-matching/) | Hard |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/mehak4563/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 <!---LeetCode Topics End-->
 
 ---
