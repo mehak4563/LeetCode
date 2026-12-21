@@ -105,6 +105,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0007-reverse-integer](https://github.com/mehak4563/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/mehak4563/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/mehak4563/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
+| [0060-permutation-sequence](https://github.com/mehak4563/LeetCode/tree/main/0060-permutation-sequence/) | Hard |
 | [0263-ugly-number](https://github.com/mehak4563/LeetCode/tree/main/0263-ugly-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/mehak4563/LeetCode/tree/main/0728-self-dividing-numbers/) | Easy |
 | [1015-smallest-integer-divisible-by-k](https://github.com/mehak4563/LeetCode/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
@@ -216,6 +217,7 @@ This repository is my personal log of solved problems, covering data structures,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0010-regular-expression-matching](https://github.com/mehak4563/LeetCode/tree/main/0010-regular-expression-matching/) | Hard |
+| [0060-permutation-sequence](https://github.com/mehak4563/LeetCode/tree/main/0060-permutation-sequence/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
