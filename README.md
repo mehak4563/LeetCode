@@ -96,6 +96,7 @@ This repository is my personal log of solved problems, covering data structures,
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mehak4563/LeetCode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/mehak4563/LeetCode/tree/main/0010-regular-expression-matching/) | Hard |
+| [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/mehak4563/LeetCode/tree/main/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | Hard |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mehak4563/LeetCode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mehak4563/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mehak4563/LeetCode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -110,6 +111,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0728-self-dividing-numbers](https://github.com/mehak4563/LeetCode/tree/main/0728-self-dividing-numbers/) | Easy |
 | [1015-smallest-integer-divisible-by-k](https://github.com/mehak4563/LeetCode/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 | [1201-ugly-number-iii](https://github.com/mehak4563/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
+| [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/mehak4563/LeetCode/tree/main/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | Hard |
 | [2485-find-the-pivot-integer](https://github.com/mehak4563/LeetCode/tree/main/2485-find-the-pivot-integer/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -120,6 +122,7 @@ This repository is my personal log of solved problems, covering data structures,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/mehak4563/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
+| [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/mehak4563/LeetCode/tree/main/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | Hard |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
