@@ -118,6 +118,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [1201-ugly-number-iii](https://github.com/mehak4563/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/mehak4563/LeetCode/tree/main/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | Hard |
 | [2485-find-the-pivot-integer](https://github.com/mehak4563/LeetCode/tree/main/2485-find-the-pivot-integer/) | Easy |
+| [2523-closest-prime-numbers-in-range](https://github.com/mehak4563/LeetCode/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -133,6 +134,7 @@ This repository is my personal log of solved problems, covering data structures,
 | ------- | ------- |
 | [0204-count-primes](https://github.com/mehak4563/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [1201-ugly-number-iii](https://github.com/mehak4563/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
+| [2523-closest-prime-numbers-in-range](https://github.com/mehak4563/LeetCode/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 ## Least Common Multiple
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -252,14 +254,17 @@ This repository is my personal log of solved problems, covering data structures,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/mehak4563/LeetCode/tree/main/0204-count-primes/) | Medium |
+| [2523-closest-prime-numbers-in-range](https://github.com/mehak4563/LeetCode/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 ## Sieve Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/mehak4563/LeetCode/tree/main/0204-count-primes/) | Medium |
+| [2523-closest-prime-numbers-in-range](https://github.com/mehak4563/LeetCode/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 ## Prime Number Sieve
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/mehak4563/LeetCode/tree/main/0204-count-primes/) | Medium |
+| [2523-closest-prime-numbers-in-range](https://github.com/mehak4563/LeetCode/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 <!---LeetCode Topics End-->
 
 ---
