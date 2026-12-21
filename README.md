@@ -81,6 +81,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0011-container-with-most-water](https://github.com/mehak4563/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/mehak4563/LeetCode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/mehak4563/LeetCode/tree/main/0015-3sum/) | Medium |
+| [0016-3sum-closest](https://github.com/mehak4563/LeetCode/tree/main/0016-3sum-closest/) | Medium |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/mehak4563/LeetCode/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mehak4563/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -151,6 +152,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0005-longest-palindromic-substring](https://github.com/mehak4563/LeetCode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/mehak4563/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/mehak4563/LeetCode/tree/main/0015-3sum/) | Medium |
+| [0016-3sum-closest](https://github.com/mehak4563/LeetCode/tree/main/0016-3sum-closest/) | Medium |
 | [0567-permutation-in-string](https://github.com/mehak4563/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
 | [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mehak4563/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -199,6 +201,7 @@ This repository is my personal log of solved problems, covering data structures,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/mehak4563/LeetCode/tree/main/0015-3sum/) | Medium |
+| [0016-3sum-closest](https://github.com/mehak4563/LeetCode/tree/main/0016-3sum-closest/) | Medium |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/mehak4563/LeetCode/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
