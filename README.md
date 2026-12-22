@@ -84,6 +84,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0016-3sum-closest](https://github.com/mehak4563/LeetCode/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/mehak4563/LeetCode/tree/main/0018-4sum/) | Medium |
 | [0118-pascals-triangle](https://github.com/mehak4563/LeetCode/tree/main/0118-pascals-triangle/) | Easy |
+| [0149-max-points-on-a-line](https://github.com/mehak4563/LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0204-count-primes](https://github.com/mehak4563/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [0812-largest-triangle-area](https://github.com/mehak4563/LeetCode/tree/main/0812-largest-triangle-area/) | Easy |
 | [0883-projection-area-of-3d-shapes](https://github.com/mehak4563/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
@@ -113,6 +114,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0009-palindrome-number](https://github.com/mehak4563/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/mehak4563/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0060-permutation-sequence](https://github.com/mehak4563/LeetCode/tree/main/0060-permutation-sequence/) | Hard |
+| [0149-max-points-on-a-line](https://github.com/mehak4563/LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0172-factorial-trailing-zeroes](https://github.com/mehak4563/LeetCode/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0204-count-primes](https://github.com/mehak4563/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [0263-ugly-number](https://github.com/mehak4563/LeetCode/tree/main/0263-ugly-number/) | Easy |
@@ -147,10 +149,12 @@ This repository is my personal log of solved problems, covering data structures,
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0149-max-points-on-a-line](https://github.com/mehak4563/LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [1201-ugly-number-iii](https://github.com/mehak4563/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0149-max-points-on-a-line](https://github.com/mehak4563/LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [1201-ugly-number-iii](https://github.com/mehak4563/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
 ## Inclusion-Exclusion Principle
 | Problem Name | Difficulty |
@@ -163,6 +167,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0003-longest-substring-without-repeating-characters](https://github.com/mehak4563/LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/mehak4563/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mehak4563/LeetCode/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0149-max-points-on-a-line](https://github.com/mehak4563/LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0567-permutation-in-string](https://github.com/mehak4563/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
 | [1015-smallest-integer-divisible-by-k](https://github.com/mehak4563/LeetCode/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mehak4563/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -297,6 +302,7 @@ This repository is my personal log of solved problems, covering data structures,
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0149-max-points-on-a-line](https://github.com/mehak4563/LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0812-largest-triangle-area](https://github.com/mehak4563/LeetCode/tree/main/0812-largest-triangle-area/) | Easy |
 | [0883-projection-area-of-3d-shapes](https://github.com/mehak4563/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 ## Matrix
