@@ -117,6 +117,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0149-max-points-on-a-line](https://github.com/mehak4563/LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0172-factorial-trailing-zeroes](https://github.com/mehak4563/LeetCode/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0204-count-primes](https://github.com/mehak4563/LeetCode/tree/main/0204-count-primes/) | Medium |
+| [0223-rectangle-area](https://github.com/mehak4563/LeetCode/tree/main/0223-rectangle-area/) | Medium |
 | [0263-ugly-number](https://github.com/mehak4563/LeetCode/tree/main/0263-ugly-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/mehak4563/LeetCode/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0812-largest-triangle-area](https://github.com/mehak4563/LeetCode/tree/main/0812-largest-triangle-area/) | Easy |
@@ -303,6 +304,7 @@ This repository is my personal log of solved problems, covering data structures,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0149-max-points-on-a-line](https://github.com/mehak4563/LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
+| [0223-rectangle-area](https://github.com/mehak4563/LeetCode/tree/main/0223-rectangle-area/) | Medium |
 | [0812-largest-triangle-area](https://github.com/mehak4563/LeetCode/tree/main/0812-largest-triangle-area/) | Easy |
 | [0883-projection-area-of-3d-shapes](https://github.com/mehak4563/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 ## Matrix
