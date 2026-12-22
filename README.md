@@ -84,6 +84,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0016-3sum-closest](https://github.com/mehak4563/LeetCode/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/mehak4563/LeetCode/tree/main/0018-4sum/) | Medium |
 | [0118-pascals-triangle](https://github.com/mehak4563/LeetCode/tree/main/0118-pascals-triangle/) | Easy |
+| [0136-single-number](https://github.com/mehak4563/LeetCode/tree/main/0136-single-number/) | Easy |
 | [0149-max-points-on-a-line](https://github.com/mehak4563/LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0204-count-primes](https://github.com/mehak4563/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [0812-largest-triangle-area](https://github.com/mehak4563/LeetCode/tree/main/0812-largest-triangle-area/) | Easy |
@@ -319,6 +320,7 @@ This repository is my personal log of solved problems, covering data structures,
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0136-single-number](https://github.com/mehak4563/LeetCode/tree/main/0136-single-number/) | Easy |
 | [0191-number-of-1-bits](https://github.com/mehak4563/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 <!---LeetCode Topics End-->
 
