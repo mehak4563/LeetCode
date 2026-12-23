@@ -87,6 +87,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0027-remove-element](https://github.com/mehak4563/LeetCode/tree/main/0027-remove-element/) | Easy |
 | [0118-pascals-triangle](https://github.com/mehak4563/LeetCode/tree/main/0118-pascals-triangle/) | Easy |
 | [0136-single-number](https://github.com/mehak4563/LeetCode/tree/main/0136-single-number/) | Easy |
+| [0137-single-number-ii](https://github.com/mehak4563/LeetCode/tree/main/0137-single-number-ii/) | Medium |
 | [0149-max-points-on-a-line](https://github.com/mehak4563/LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0204-count-primes](https://github.com/mehak4563/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [0812-largest-triangle-area](https://github.com/mehak4563/LeetCode/tree/main/0812-largest-triangle-area/) | Easy |
@@ -343,6 +344,7 @@ This repository is my personal log of solved problems, covering data structures,
 | ------- | ------- |
 | [0089-gray-code](https://github.com/mehak4563/LeetCode/tree/main/0089-gray-code/) | Medium |
 | [0136-single-number](https://github.com/mehak4563/LeetCode/tree/main/0136-single-number/) | Easy |
+| [0137-single-number-ii](https://github.com/mehak4563/LeetCode/tree/main/0137-single-number-ii/) | Medium |
 | [0191-number-of-1-bits](https://github.com/mehak4563/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/mehak4563/LeetCode/tree/main/0371-sum-of-two-integers/) | Medium |
 ## Heap (Priority Queue)
