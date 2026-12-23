@@ -92,6 +92,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0204-count-primes](https://github.com/mehak4563/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [0812-largest-triangle-area](https://github.com/mehak4563/LeetCode/tree/main/0812-largest-triangle-area/) | Easy |
 | [0883-projection-area-of-3d-shapes](https://github.com/mehak4563/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
+| [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/mehak4563/LeetCode/tree/main/1239-maximum-length-of-a-concatenated-string-with-unique-characters/) | Medium |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/mehak4563/LeetCode/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mehak4563/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -212,6 +213,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0022-generate-parentheses](https://github.com/mehak4563/LeetCode/tree/main/0022-generate-parentheses/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mehak4563/LeetCode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0567-permutation-in-string](https://github.com/mehak4563/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
+| [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/mehak4563/LeetCode/tree/main/1239-maximum-length-of-a-concatenated-string-with-unique-characters/) | Medium |
 | [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mehak4563/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mehak4563/LeetCode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
@@ -292,6 +294,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mehak4563/LeetCode/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/mehak4563/LeetCode/tree/main/0022-generate-parentheses/) | Medium |
 | [0089-gray-code](https://github.com/mehak4563/LeetCode/tree/main/0089-gray-code/) | Medium |
+| [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/mehak4563/LeetCode/tree/main/1239-maximum-length-of-a-concatenated-string-with-unique-characters/) | Medium |
 ## Primality Test
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -347,6 +350,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0137-single-number-ii](https://github.com/mehak4563/LeetCode/tree/main/0137-single-number-ii/) | Medium |
 | [0191-number-of-1-bits](https://github.com/mehak4563/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/mehak4563/LeetCode/tree/main/0371-sum-of-two-integers/) | Medium |
+| [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/mehak4563/LeetCode/tree/main/1239-maximum-length-of-a-concatenated-string-with-unique-characters/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
