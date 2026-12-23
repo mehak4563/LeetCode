@@ -106,6 +106,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0118-pascals-triangle](https://github.com/mehak4563/LeetCode/tree/main/0118-pascals-triangle/) | Easy |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/mehak4563/LeetCode/tree/main/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | Hard |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mehak4563/LeetCode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/mehak4563/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mehak4563/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mehak4563/LeetCode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Math
@@ -173,6 +174,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0149-max-points-on-a-line](https://github.com/mehak4563/LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0567-permutation-in-string](https://github.com/mehak4563/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
 | [1015-smallest-integer-divisible-by-k](https://github.com/mehak4563/LeetCode/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/mehak4563/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mehak4563/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -203,6 +205,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mehak4563/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mehak4563/LeetCode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/mehak4563/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mehak4563/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
