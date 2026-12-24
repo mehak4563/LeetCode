@@ -96,6 +96,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/mehak4563/LeetCode/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mehak4563/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/mehak4563/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/mehak4563/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/mehak4563/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mehak4563/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
@@ -339,6 +340,7 @@ This repository is my personal log of solved problems, covering data structures,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0883-projection-area-of-3d-shapes](https://github.com/mehak4563/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/mehak4563/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Polygons
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -384,6 +386,14 @@ This repository is my personal log of solved problems, covering data structures,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/mehak4563/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/mehak4563/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/mehak4563/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 <!---LeetCode Topics End-->
 
 ---
