@@ -97,6 +97,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mehak4563/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/mehak4563/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/mehak4563/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/mehak4563/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/mehak4563/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mehak4563/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
@@ -112,6 +113,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0233-number-of-digit-one](https://github.com/mehak4563/LeetCode/tree/main/0233-number-of-digit-one/) | Hard |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/mehak4563/LeetCode/tree/main/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | Hard |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mehak4563/LeetCode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/mehak4563/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/mehak4563/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mehak4563/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mehak4563/LeetCode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -341,6 +343,7 @@ This repository is my personal log of solved problems, covering data structures,
 | ------- | ------- |
 | [0883-projection-area-of-3d-shapes](https://github.com/mehak4563/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/mehak4563/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/mehak4563/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Polygons
 | Problem Name | Difficulty |
 | ------- | ------- |
