@@ -123,6 +123,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0007-reverse-integer](https://github.com/mehak4563/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/mehak4563/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/mehak4563/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
+| [0029-divide-two-integers](https://github.com/mehak4563/LeetCode/tree/main/0029-divide-two-integers/) | Medium |
 | [0060-permutation-sequence](https://github.com/mehak4563/LeetCode/tree/main/0060-permutation-sequence/) | Hard |
 | [0089-gray-code](https://github.com/mehak4563/LeetCode/tree/main/0089-gray-code/) | Medium |
 | [0149-max-points-on-a-line](https://github.com/mehak4563/LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
@@ -351,6 +352,7 @@ This repository is my personal log of solved problems, covering data structures,
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0029-divide-two-integers](https://github.com/mehak4563/LeetCode/tree/main/0029-divide-two-integers/) | Medium |
 | [0089-gray-code](https://github.com/mehak4563/LeetCode/tree/main/0089-gray-code/) | Medium |
 | [0136-single-number](https://github.com/mehak4563/LeetCode/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/mehak4563/LeetCode/tree/main/0137-single-number-ii/) | Medium |
