@@ -134,6 +134,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0263-ugly-number](https://github.com/mehak4563/LeetCode/tree/main/0263-ugly-number/) | Easy |
 | [0319-bulb-switcher](https://github.com/mehak4563/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/mehak4563/LeetCode/tree/main/0371-sum-of-two-integers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/mehak4563/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0728-self-dividing-numbers](https://github.com/mehak4563/LeetCode/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0812-largest-triangle-area](https://github.com/mehak4563/LeetCode/tree/main/0812-largest-triangle-area/) | Easy |
 | [0883-projection-area-of-3d-shapes](https://github.com/mehak4563/LeetCode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
@@ -358,6 +359,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0137-single-number-ii](https://github.com/mehak4563/LeetCode/tree/main/0137-single-number-ii/) | Medium |
 | [0191-number-of-1-bits](https://github.com/mehak4563/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/mehak4563/LeetCode/tree/main/0371-sum-of-two-integers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/mehak4563/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/mehak4563/LeetCode/tree/main/1239-maximum-length-of-a-concatenated-string-with-unique-characters/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -394,10 +396,12 @@ This repository is my personal log of solved problems, covering data structures,
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/mehak4563/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/mehak4563/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/mehak4563/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/mehak4563/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 <!---LeetCode Topics End-->
 
