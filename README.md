@@ -102,6 +102,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [2256-minimum-average-difference](https://github.com/mehak4563/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/mehak4563/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mehak4563/LeetCode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/mehak4563/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mehak4563/LeetCode/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/mehak4563/LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Dynamic Programming
@@ -190,6 +191,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [1015-smallest-integer-divisible-by-k](https://github.com/mehak4563/LeetCode/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/mehak4563/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mehak4563/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/mehak4563/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -265,6 +267,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0018-4sum](https://github.com/mehak4563/LeetCode/tree/main/0018-4sum/) | Medium |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/mehak4563/LeetCode/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mehak4563/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/mehak4563/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -405,6 +408,10 @@ This repository is my personal log of solved problems, covering data structures,
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/mehak4563/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/mehak4563/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/mehak4563/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 <!---LeetCode Topics End-->
 
 ---
