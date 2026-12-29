@@ -85,6 +85,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0018-4sum](https://github.com/mehak4563/LeetCode/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mehak4563/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/mehak4563/LeetCode/tree/main/0027-remove-element/) | Easy |
+| [0031-next-permutation](https://github.com/mehak4563/LeetCode/tree/main/0031-next-permutation/) | Medium |
 | [0118-pascals-triangle](https://github.com/mehak4563/LeetCode/tree/main/0118-pascals-triangle/) | Easy |
 | [0136-single-number](https://github.com/mehak4563/LeetCode/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/mehak4563/LeetCode/tree/main/0137-single-number-ii/) | Medium |
@@ -206,6 +207,7 @@ This repository is my personal log of solved problems, covering data structures,
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mehak4563/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/mehak4563/LeetCode/tree/main/0027-remove-element/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mehak4563/LeetCode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0031-next-permutation](https://github.com/mehak4563/LeetCode/tree/main/0031-next-permutation/) | Medium |
 | [0567-permutation-in-string](https://github.com/mehak4563/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
 | [1813-sentence-similarity-iii](https://github.com/mehak4563/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mehak4563/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
