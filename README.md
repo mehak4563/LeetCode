@@ -430,6 +430,7 @@ This repository is my personal log of solved problems, covering data structures,
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/mehak4563/LeetCode/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mehak4563/LeetCode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Topological Sort
 | Problem Name | Difficulty |
